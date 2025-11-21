@@ -1,0 +1,2 @@
+# segufutFrontend
+angular framework
